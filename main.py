@@ -7,6 +7,9 @@ at 2 a.m., rewritten until it went soft, then deleted - and the way
 the unsent sentence keeps living in the dark like a light left on.
 """
 
+# The poem is about the unsent message: the draft that stayed in the phone.
+# What was never sent still says something — silence can be the loudest line.
+
 import os
 
 POEM = """At 2 a.m. I typed I miss you
